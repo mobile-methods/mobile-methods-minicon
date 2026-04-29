@@ -78,7 +78,7 @@ window.SITE_DATA = {
     {
       name: 'Laura Marciano',
       affiliation: 'Assistant Professor, The Media School, Indiana University Bloomington',
-      bio: 'Professor Marciano studies how smartphone and social media use influence adolescent well-being using longitudinal, real-time methods such as ecological momentary assessment, trace data, and digital biomarkers.<br /><br /><a href="https://www.laura-marciano.com/" target="_blank" rel="noopener noreferrer">Visit Laura Marciano\'s website</a>.',
+      bio: 'Professor Marciano studies how smartphone and social media use influence adolescent well-being using longitudinal, real-time methods such as ecological momentary assessment, trace data, and digital biomarkers.<br /><br /><a href="https://mediaschool.indiana.edu/people/profile.html?p=laumarci" target="_blank" rel="noopener noreferrer">Visit Laura Marciano\'s website</a>.',
       image: 'assets/images/marciano.webp',
       alt: 'Headshot of Laura Marciano',
       focus: '50% 20%'
